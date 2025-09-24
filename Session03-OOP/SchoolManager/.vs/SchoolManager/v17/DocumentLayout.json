@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ki5\\PRN212\\Session03-OOP\\SchoolManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D8751F-6B90-4002-A2A4-BC6DFE538A85}|Baor.StudentManager\\Baor.StudentManager.csproj|d:\\ki5\\prn212\\session03-oop\\schoolmanager\\baor.studentmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7D8751F-6B90-4002-A2A4-BC6DFE538A85}|Baor.StudentManager\\Baor.StudentManager.csproj|solutionrelative:baor.studentmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D8751F-6B90-4002-A2A4-BC6DFE538A85}|Baor.StudentManager\\Baor.StudentManager.csproj|d:\\ki5\\prn212\\session03-oop\\schoolmanager\\baor.studentmanager\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7D8751F-6B90-4002-A2A4-BC6DFE538A85}|Baor.StudentManager\\Baor.StudentManager.csproj|solutionrelative:baor.studentmanager\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\ki5\\PRN212\\Session03-OOP\\SchoolManager\\Baor.StudentManager\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Baor.StudentManager\\Entities\\Student.cs",
+              "ToolTip": "D:\\ki5\\PRN212\\Session03-OOP\\SchoolManager\\Baor.StudentManager\\Entities\\Student.cs",
+              "RelativeToolTip": "Baor.StudentManager\\Entities\\Student.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAkwE0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T01:36:28.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ki5\\PRN212\\Session03-OOP\\SchoolManager\\Baor.StudentManager\\Program.cs",
+              "RelativeDocumentMoniker": "Baor.StudentManager\\Program.cs",
+              "ToolTip": "D:\\ki5\\PRN212\\Session03-OOP\\SchoolManager\\Baor.StudentManager\\Program.cs",
+              "RelativeToolTip": "Baor.StudentManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T01:30:03.422Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

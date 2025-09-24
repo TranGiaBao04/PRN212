@@ -1,0 +1,14 @@
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\bin\Debug\net9.0\Baor.Parameters.exe
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\bin\Debug\net9.0\Baor.Parameters.deps.json
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\bin\Debug\net9.0\Baor.Parameters.runtimeconfig.json
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\bin\Debug\net9.0\Baor.Parameters.dll
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\bin\Debug\net9.0\Baor.Parameters.pdb
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.AssemblyInfoInputs.cache
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.AssemblyInfo.cs
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.dll
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\refint\Baor.Parameters.dll
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.pdb
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\Baor.Parameters.genruntimeconfig.cache
+D:\ki5\PRN212\Session02-Language\Parameters\Baor.Parameters\obj\Debug\net9.0\ref\Baor.Parameters.dll

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BmiTester", "BmiTester\BmiTester.csproj", "{FB3156ED-369A-4A98-BE47-60FA4930921F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB3156ED-369A-4A98-BE47-60FA4930921F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB3156ED-369A-4A98-BE47-60FA4930921F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB3156ED-369A-4A98-BE47-60FA4930921F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB3156ED-369A-4A98-BE47-60FA4930921F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {50A68061-F48C-4D54-9D79-A82DB13A4724}
+	EndGlobalSection
+EndGlobal

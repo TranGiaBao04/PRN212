@@ -1,0 +1,14 @@
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\bin\Debug\net9.0\Control_Structure.exe
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\bin\Debug\net9.0\Control_Structure.deps.json
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\bin\Debug\net9.0\Control_Structure.runtimeconfig.json
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\bin\Debug\net9.0\Control_Structure.dll
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\bin\Debug\net9.0\Control_Structure.pdb
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.AssemblyInfoInputs.cache
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.AssemblyInfo.cs
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.dll
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\refint\Control_Structure.dll
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.pdb
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\Control_Structure.genruntimeconfig.cache
+D:\ki5\PRN212\TestCode\Prac\Control_Structure\obj\Debug\net9.0\ref\Control_Structure.dll

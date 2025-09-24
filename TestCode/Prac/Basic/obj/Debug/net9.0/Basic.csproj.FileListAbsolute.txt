@@ -1,0 +1,14 @@
+D:\ki5\PRN212\TestCode\Prac\Basic\bin\Debug\net9.0\Basic.exe
+D:\ki5\PRN212\TestCode\Prac\Basic\bin\Debug\net9.0\Basic.deps.json
+D:\ki5\PRN212\TestCode\Prac\Basic\bin\Debug\net9.0\Basic.runtimeconfig.json
+D:\ki5\PRN212\TestCode\Prac\Basic\bin\Debug\net9.0\Basic.dll
+D:\ki5\PRN212\TestCode\Prac\Basic\bin\Debug\net9.0\Basic.pdb
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.AssemblyInfoInputs.cache
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.AssemblyInfo.cs
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.dll
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\refint\Basic.dll
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.pdb
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\Basic.genruntimeconfig.cache
+D:\ki5\PRN212\TestCode\Prac\Basic\obj\Debug\net9.0\ref\Basic.dll

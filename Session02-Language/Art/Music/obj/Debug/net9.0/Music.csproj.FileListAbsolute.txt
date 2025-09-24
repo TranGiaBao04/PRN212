@@ -1,0 +1,14 @@
+D:\ki5\PRN212\Session02-Language\Art\Music\bin\Debug\net9.0\Music.exe
+D:\ki5\PRN212\Session02-Language\Art\Music\bin\Debug\net9.0\Music.deps.json
+D:\ki5\PRN212\Session02-Language\Art\Music\bin\Debug\net9.0\Music.runtimeconfig.json
+D:\ki5\PRN212\Session02-Language\Art\Music\bin\Debug\net9.0\Music.dll
+D:\ki5\PRN212\Session02-Language\Art\Music\bin\Debug\net9.0\Music.pdb
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.AssemblyInfoInputs.cache
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.AssemblyInfo.cs
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.dll
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\refint\Music.dll
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.pdb
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\Music.genruntimeconfig.cache
+D:\ki5\PRN212\Session02-Language\Art\Music\obj\Debug\net9.0\ref\Music.dll
