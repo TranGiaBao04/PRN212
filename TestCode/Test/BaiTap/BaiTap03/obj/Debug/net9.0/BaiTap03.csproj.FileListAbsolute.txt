@@ -1,0 +1,15 @@
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\bin\Debug\net9.0\BaiTap03.exe
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\bin\Debug\net9.0\BaiTap03.deps.json
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\bin\Debug\net9.0\BaiTap03.runtimeconfig.json
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\bin\Debug\net9.0\BaiTap03.dll
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\bin\Debug\net9.0\BaiTap03.pdb
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.AssemblyInfoInputs.cache
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.AssemblyInfo.cs
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.sourcelink.json
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.dll
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\refint\BaiTap03.dll
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.pdb
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\BaiTap03.genruntimeconfig.cache
+D:\ki5\PRN212\TestCode\Test\BaiTap\BaiTap03\obj\Debug\net9.0\ref\BaiTap03.dll

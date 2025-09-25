@@ -12,3 +12,4 @@ D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager\obj\Debug\net9.0\r
 D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager\obj\Debug\net9.0\Baor.StudentManager.pdb
 D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager\obj\Debug\net9.0\Baor.StudentManager.genruntimeconfig.cache
 D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager\obj\Debug\net9.0\ref\Baor.StudentManager.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager\obj\Debug\net9.0\Baor.StudentManager.sourcelink.json

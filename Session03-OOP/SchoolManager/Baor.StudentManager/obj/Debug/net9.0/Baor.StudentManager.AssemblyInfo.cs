@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Baor.StudentManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31b1f34526038dcc721497989ef20870dd583428")]
 [assembly: System.Reflection.AssemblyProductAttribute("Baor.StudentManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Baor.StudentManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

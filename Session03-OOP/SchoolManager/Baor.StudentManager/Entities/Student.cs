@@ -34,7 +34,7 @@ namespace Baor.StudentManager.Entities
         // có nhiều constructor tùy thuộc cách điền form, tùy thuộc vào requried - info bắt buộc phải điền
         // hàm truyền thống get/set tostring
         // Get trả ra thông tin mà object đã đc đổ vào
-        //Set chỉnh sửa lại thông tin object đã đc đổ vào trc đó
+        // Set chỉnh sửa lại thông tin object đã đc đổ vào trc đó
         // ko có tool generate giúp như netbeans, intelij - có lý do học sau
 
         public string GetId()

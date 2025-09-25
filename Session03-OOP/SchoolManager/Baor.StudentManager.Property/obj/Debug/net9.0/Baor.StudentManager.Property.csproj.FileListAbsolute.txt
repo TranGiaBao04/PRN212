@@ -1,0 +1,15 @@
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\bin\Debug\net9.0\Baor.StudentManager.Property.exe
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\bin\Debug\net9.0\Baor.StudentManager.Property.deps.json
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\bin\Debug\net9.0\Baor.StudentManager.Property.runtimeconfig.json
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\bin\Debug\net9.0\Baor.StudentManager.Property.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\bin\Debug\net9.0\Baor.StudentManager.Property.pdb
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.AssemblyInfoInputs.cache
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.AssemblyInfo.cs
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.sourcelink.json
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\refint\Baor.StudentManager.Property.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.pdb
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\Baor.StudentManager.Property.genruntimeconfig.cache
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.Property\obj\Debug\net9.0\ref\Baor.StudentManager.Property.dll

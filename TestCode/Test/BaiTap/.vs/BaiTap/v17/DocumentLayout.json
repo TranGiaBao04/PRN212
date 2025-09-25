@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9E5F3AA9-5DC0-4F92-98F7-ADB27EC64512}|BaiTap02\\BaiTap02.csproj|d:\\ki5\\prn212\\testcode\\test\\baitap\\baitap02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E5F3AA9-5DC0-4F92-98F7-ADB27EC64512}|BaiTap02\\BaiTap02.csproj|solutionrelative:baitap02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E5AC4E22-B4B7-438B-9DD3-9724FC2D96FC}|BaiTap03\\BaiTap03.csproj|d:\\ki5\\prn212\\testcode\\test\\baitap\\baitap03\\hinhhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5AC4E22-B4B7-438B-9DD3-9724FC2D96FC}|BaiTap03\\BaiTap03.csproj|solutionrelative:baitap03\\hinhhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9E5F3AA9-5DC0-4F92-98F7-ADB27EC64512}|BaiTap02\\BaiTap02.csproj|d:\\ki5\\prn212\\testcode\\test\\baitap\\baitap02\\nhansu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E5F3AA9-5DC0-4F92-98F7-ADB27EC64512}|BaiTap02\\BaiTap02.csproj|solutionrelative:baitap02\\nhansu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E5AC4E22-B4B7-438B-9DD3-9724FC2D96FC}|BaiTap03\\BaiTap03.csproj|d:\\ki5\\prn212\\testcode\\test\\baitap\\baitap03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5AC4E22-B4B7-438B-9DD3-9724FC2D96FC}|BaiTap03\\BaiTap03.csproj|solutionrelative:baitap03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "NhanSu.cs",
-              "DocumentMoniker": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap02\\NhanSu.cs",
-              "RelativeDocumentMoniker": "BaiTap02\\NhanSu.cs",
-              "ToolTip": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap02\\NhanSu.cs",
-              "RelativeToolTip": "BaiTap02\\NhanSu.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAwwFYAAAAXAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "HinhHoc.cs",
+              "DocumentMoniker": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap03\\HinhHoc.cs",
+              "RelativeDocumentMoniker": "BaiTap03\\HinhHoc.cs",
+              "ToolTip": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap03\\HinhHoc.cs",
+              "RelativeToolTip": "BaiTap03\\HinhHoc.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA4wDEAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T04:07:13.382Z",
+              "WhenOpened": "2025-09-25T07:45:59.173Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap02\\Program.cs",
-              "RelativeDocumentMoniker": "BaiTap02\\Program.cs",
-              "ToolTip": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap02\\Program.cs",
-              "RelativeToolTip": "BaiTap02\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap03\\Program.cs",
+              "RelativeDocumentMoniker": "BaiTap03\\Program.cs",
+              "ToolTip": "D:\\ki5\\PRN212\\TestCode\\Test\\BaiTap\\BaiTap03\\Program.cs",
+              "RelativeToolTip": "BaiTap03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-20T03:48:40.735Z",
+              "WhenOpened": "2025-09-25T07:38:36.032Z",
               "EditorCaption": ""
             }
           ]
