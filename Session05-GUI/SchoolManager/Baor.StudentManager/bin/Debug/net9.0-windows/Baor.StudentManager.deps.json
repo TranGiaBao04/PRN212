@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Baor.StudentManager/1.0.0": {
+        "dependencies": {
+          "Baor.StudentManager.DAL": "1.0.0"
+        },
+        "runtime": {
+          "Baor.StudentManager.dll": {}
+        }
+      },
+      "Baor.StudentManager.DAL/1.0.0": {
+        "runtime": {
+          "Baor.StudentManager.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Baor.StudentManager/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Baor.StudentManager.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

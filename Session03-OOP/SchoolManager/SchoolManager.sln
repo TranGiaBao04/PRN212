@@ -7,6 +7,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Baor.StudentManager", "Baor
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Baor.StudentManager.Property", "Baor.StudentManager.Property\Baor.StudentManager.Property.csproj", "{DA510DB5-A466-4191-B051-73496CA9BAE1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Baor.StudentManager.FullProperty", "Baor.StudentManager.FullProperty\Baor.StudentManager.FullProperty.csproj", "{66AB100E-8672-447E-9484-0255A2E2DB50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Baor.StudentManager.AutoProperty", "Baor.StudentManager.AutoProperty\Baor.StudentManager.AutoProperty.csproj", "{151C951C-0212-4A96-9466-5ACE8849B565}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +25,14 @@ Global
 		{DA510DB5-A466-4191-B051-73496CA9BAE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DA510DB5-A466-4191-B051-73496CA9BAE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DA510DB5-A466-4191-B051-73496CA9BAE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66AB100E-8672-447E-9484-0255A2E2DB50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66AB100E-8672-447E-9484-0255A2E2DB50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66AB100E-8672-447E-9484-0255A2E2DB50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66AB100E-8672-447E-9484-0255A2E2DB50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{151C951C-0212-4A96-9466-5ACE8849B565}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{151C951C-0212-4A96-9466-5ACE8849B565}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{151C951C-0212-4A96-9466-5ACE8849B565}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{151C951C-0212-4A96-9466-5ACE8849B565}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

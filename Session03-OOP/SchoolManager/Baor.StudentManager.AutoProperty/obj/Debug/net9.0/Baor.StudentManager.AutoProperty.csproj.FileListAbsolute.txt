@@ -1,0 +1,15 @@
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\bin\Debug\net9.0\Baor.StudentManager.AutoProperty.exe
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\bin\Debug\net9.0\Baor.StudentManager.AutoProperty.deps.json
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\bin\Debug\net9.0\Baor.StudentManager.AutoProperty.runtimeconfig.json
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\bin\Debug\net9.0\Baor.StudentManager.AutoProperty.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\bin\Debug\net9.0\Baor.StudentManager.AutoProperty.pdb
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.AssemblyInfoInputs.cache
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.AssemblyInfo.cs
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.sourcelink.json
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\refint\Baor.StudentManager.AutoProperty.dll
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.pdb
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\Baor.StudentManager.AutoProperty.genruntimeconfig.cache
+D:\ki5\PRN212\Session03-OOP\SchoolManager\Baor.StudentManager.AutoProperty\obj\Debug\net9.0\ref\Baor.StudentManager.AutoProperty.dll

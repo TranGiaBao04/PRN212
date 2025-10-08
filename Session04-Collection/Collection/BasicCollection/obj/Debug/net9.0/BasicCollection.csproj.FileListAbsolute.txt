@@ -1,0 +1,15 @@
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.AssemblyInfoInputs.cache
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.AssemblyInfo.cs
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.sourcelink.json
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\bin\Debug\net9.0\BasicCollection.exe
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\bin\Debug\net9.0\BasicCollection.deps.json
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\bin\Debug\net9.0\BasicCollection.runtimeconfig.json
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\bin\Debug\net9.0\BasicCollection.dll
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\bin\Debug\net9.0\BasicCollection.pdb
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.dll
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\refint\BasicCollection.dll
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.pdb
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\BasicCollection.genruntimeconfig.cache
+D:\ki5\PRN212\Session04-Collection\Collection\BasicCollection\obj\Debug\net9.0\ref\BasicCollection.dll

@@ -1,0 +1,12 @@
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\bin\Debug\net9.0\Baor.StudentManager.DAL.deps.json
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\bin\Debug\net9.0\Baor.StudentManager.DAL.dll
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\bin\Debug\net9.0\Baor.StudentManager.DAL.pdb
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.AssemblyInfoInputs.cache
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.AssemblyInfo.cs
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.csproj.CoreCompileInputs.cache
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.sourcelink.json
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.dll
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\refint\Baor.StudentManager.DAL.dll
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\Baor.StudentManager.DAL.pdb
+D:\ki5\PRN212\Session05-GUI\SchoolManager\Baor.StudentManager.DAL\obj\Debug\net9.0\ref\Baor.StudentManager.DAL.dll
